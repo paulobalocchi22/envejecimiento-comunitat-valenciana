@@ -1,0 +1,543 @@
+﻿cod_ine,nombre,comarca,provincia,cod_prov,area_ha
+03001,l'Atzúbia,la Marina Alta,Alacant/Alicante,03,1467.97
+03002,Agost,l'Alacantí,Alacant/Alicante,03,6665.38
+03003,Agres,el Comtat,Alacant/Alicante,03,2584.57
+03004,Aigües,l'Alacantí,Alacant/Alicante,03,1846.24
+03005,Albatera,el Baix Segura/La Vega Baja,Alacant/Alicante,03,6187.96
+03006,Alcalalí,la Marina Alta,Alacant/Alicante,03,1437.51
+03007,Alcosser,el Comtat,Alacant/Alicante,03,438.93
+03008,Alcoleja,el Comtat,Alacant/Alicante,03,1456.77
+03009,Alcoi,l'Alcoià,Alacant/Alicante,03,13000.09
+03010,Alfafara,el Comtat,Alacant/Alicante,03,1978.34
+03011,l'Alfàs del Pi,la Marina Baixa,Alacant/Alicante,03,1990.48
+03012,Algorfa,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1847.33
+03013,Algueña,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,1810.72
+03014,Alacant,l'Alacantí,Alacant/Alicante,03,20258.34
+03015,Almoradí,el Baix Segura/La Vega Baja,Alacant/Alicante,03,4265.26
+03016,Almudaina,el Comtat,Alacant/Alicante,03,882.48
+03017,l'Alqueria d'Asnar,el Comtat,Alacant/Alicante,03,109.21
+03018,Altea,la Marina Baixa,Alacant/Alicante,03,3459.52
+03019,Aspe,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,7052.23
+03020,Balones,el Comtat,Alacant/Alicante,03,1125.13
+03021,Banyeres de Mariola,l'Alcoià,Alacant/Alicante,03,5028.69
+03022,Benasau,el Comtat,Alacant/Alicante,03,904.52
+03023,Beneixama,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,3489.29
+03024,Benejúzar,el Baix Segura/La Vega Baja,Alacant/Alicante,03,932.84
+03025,Benferri,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1237.12
+03026,Beniarbeig,la Marina Alta,Alacant/Alicante,03,740.42
+03027,Beniardà,la Marina Baixa,Alacant/Alicante,03,1575.02
+03028,Beniarrés,el Comtat,Alacant/Alicante,03,2022.44
+03029,Benigembla,la Marina Alta,Alacant/Alicante,03,1846.86
+03030,Benidoleig,la Marina Alta,Alacant/Alicante,03,748.53
+03031,Benidorm,la Marina Baixa,Alacant/Alicante,03,3850.79
+03032,Benifallim,l'Alcoià,Alacant/Alicante,03,1369.45
+03033,Benifato,la Marina Baixa,Alacant/Alicante,03,1188.81
+03034,Benijófar,el Baix Segura/La Vega Baja,Alacant/Alicante,03,436.1
+03035,Benilloba,el Comtat,Alacant/Alicante,03,954.26
+03036,Benillup,el Comtat,Alacant/Alicante,03,338.05
+03037,Benimantell,la Marina Baixa,Alacant/Alicante,03,3795.29
+03038,Benimarfull,el Comtat,Alacant/Alicante,03,558.46
+03039,Benimassot,el Comtat,Alacant/Alicante,03,951.84
+03040,Benimeli,la Marina Alta,Alacant/Alicante,03,345.84
+03041,Benissa,la Marina Alta,Alacant/Alicante,03,6978.82
+03042,el Poble Nou de Benitatxell,la Marina Alta,Alacant/Alicante,03,1269.87
+03043,Biar,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,9817.98
+03044,Bigastro,el Baix Segura/La Vega Baja,Alacant/Alicante,03,409.81
+03045,Bolulla,la Marina Baixa,Alacant/Alicante,03,1376.36
+03046,Busot,l'Alacantí,Alacant/Alicante,03,3365.07
+03047,Calp,la Marina Alta,Alacant/Alicante,03,2360.08
+03048,Callosa d'en Sarrià,la Marina Baixa,Alacant/Alicante,03,3469.22
+03049,Callosa de Segura,el Baix Segura/La Vega Baja,Alacant/Alicante,03,2491.98
+03050,el Campello,l'Alacantí,Alacant/Alicante,03,5532.78
+03051,el Camp de Mirra,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,2181.79
+03052,Cañada,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,1932.55
+03053,Castalla,l'Alcoià,Alacant/Alicante,03,11469.3
+03054,Castell de Castells,la Marina Alta,Alacant/Alicante,03,4600.87
+03055,Catral,el Baix Segura/La Vega Baja,Alacant/Alicante,03,2002.55
+03056,Cocentaina,el Comtat,Alacant/Alicante,03,5292.19
+03057,Confrides,la Marina Baixa,Alacant/Alicante,03,4000.74
+03058,Cox,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1676.22
+03059,Crevillent,el Baix Vinalopó,Alacant/Alicante,03,10456.07
+03060,Quatretondeta,el Comtat,Alacant/Alicante,03,1671.44
+03061,Daya Nueva,el Baix Segura/La Vega Baja,Alacant/Alicante,03,717.22
+03062,Daya Vieja,el Baix Segura/La Vega Baja,Alacant/Alicante,03,314.53
+03063,Dénia,la Marina Alta,Alacant/Alicante,03,6628.32
+03064,Dolores,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1865.71
+03065,Elx,el Baix Vinalopó,Alacant/Alicante,03,32691.75
+03066,Elda,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,4560.16
+03067,Fageca,el Comtat,Alacant/Alicante,03,1018.06
+03068,Famorca,el Comtat,Alacant/Alicante,03,973.01
+03069,Finestrat,la Marina Baixa,Alacant/Alicante,03,4226.53
+03070,Formentera del Segura,el Baix Segura/La Vega Baja,Alacant/Alicante,03,435.0
+03071,Gata de Gorgos,la Marina Alta,Alacant/Alicante,03,2035.01
+03072,Gaianes,el Comtat,Alacant/Alicante,03,957.55
+03073,Gorga,el Comtat,Alacant/Alicante,03,911.1
+03074,Granja de Rocamora,el Baix Segura/La Vega Baja,Alacant/Alicante,03,705.2
+03075,el Castell de Guadalest,la Marina Baixa,Alacant/Alicante,03,1597.13
+03076,Guardamar del Segura,el Baix Segura/La Vega Baja,Alacant/Alicante,03,3370.69
+03077,el Fondó de les Neus,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,6887.77
+03078,Hondón de los Frailes,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,1254.58
+03079,Ibi,l'Alcoià,Alacant/Alicante,03,6248.25
+03080,Jacarilla,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1220.51
+03081,Xaló,la Marina Alta,Alacant/Alicante,03,3466.88
+03082,Xàbia,la Marina Alta,Alacant/Alicante,03,6893.84
+03083,Xixona,l'Alacantí,Alacant/Alicante,03,16374.61
+03084,l'Orxa,el Comtat,Alacant/Alicante,03,3173.29
+03085,Llíber,la Marina Alta,Alacant/Alicante,03,2200.29
+03086,Millena,el Comtat,Alacant/Alicante,03,977.72
+03088,Monforte del Cid,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,7954.12
+03089,Monòver,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,15225.76
+03090,Mutxamel,l'Alacantí,Alacant/Alicante,03,4774.38
+03091,Murla,la Marina Alta,Alacant/Alicante,03,581.77
+03092,Muro de Alcoy,el Comtat,Alacant/Alicante,03,3026.71
+03093,Novelda,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,7573.33
+03094,la Nucia,la Marina Baixa,Alacant/Alicante,03,2132.22
+03095,Ondara,la Marina Alta,Alacant/Alicante,03,1035.42
+03096,Onil,l'Alcoià,Alacant/Alicante,03,4836.52
+03097,Orba,la Marina Alta,Alacant/Alicante,03,1774.38
+03098,Orxeta,la Marina Baixa,Alacant/Alicante,03,2407.68
+03099,Orihuela,el Baix Segura/La Vega Baja,Alacant/Alicante,03,36556.19
+03100,Parcent,la Marina Alta,Alacant/Alicante,03,1178.29
+03101,Pedreguer,la Marina Alta,Alacant/Alicante,03,2962.9
+03102,Pego,la Marina Alta,Alacant/Alicante,03,5290.99
+03103,Penàguila,l'Alcoià,Alacant/Alicante,03,4993.94
+03104,Petrer,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,10429.83
+03105,el Pinós,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,12700.24
+03106,Planes,el Comtat,Alacant/Alicante,03,3888.78
+03107,Polop,la Marina Baixa,Alacant/Alicante,03,2257.54
+03109,Rafal,el Baix Segura/La Vega Baja,Alacant/Alicante,03,156.46
+03110,el Ràfol d'Almúnia,la Marina Alta,Alacant/Alicante,03,488.73
+03111,Redován,el Baix Segura/La Vega Baja,Alacant/Alicante,03,944.79
+03112,Relleu,la Marina Baixa,Alacant/Alicante,03,7683.0
+03113,Rojales,el Baix Segura/La Vega Baja,Alacant/Alicante,03,2773.08
+03114,la Romana,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,03,4323.2
+03115,Sagra,la Marina Alta,Alacant/Alicante,03,562.94
+03116,Salinas,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,6202.18
+03117,Sanet y Negrals,la Marina Alta,Alacant/Alicante,03,394.51
+03118,San Fulgencio,el Baix Segura/La Vega Baja,Alacant/Alicante,03,2070.56
+03119,Sant Joan d'Alacant,l'Alacantí,Alacant/Alicante,03,956.93
+03120,San Miguel de Salinas,el Baix Segura/La Vega Baja,Alacant/Alicante,03,5485.29
+03121,Santa Pola,el Baix Vinalopó,Alacant/Alicante,03,5831.14
+03122,Sant Vicent del Raspeig,l'Alacantí,Alacant/Alicante,03,4021.61
+03123,Sax,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,6347.09
+03124,Sella,la Marina Baixa,Alacant/Alicante,03,3885.31
+03125,Senija,la Marina Alta,Alacant/Alicante,03,479.09
+03127,Tàrbena,la Marina Baixa,Alacant/Alicante,03,3141.9
+03128,Teulada,la Marina Alta,Alacant/Alicante,03,3233.92
+03129,Tibi,l'Alcoià,Alacant/Alicante,03,7040.41
+03130,Tollos,el Comtat,Alacant/Alicante,03,1598.39
+03131,Tormos,la Marina Alta,Alacant/Alicante,03,535.82
+03132,la Torre de les Maçanes,l'Alacantí,Alacant/Alicante,03,3649.62
+03133,Torrevieja,el Baix Segura/La Vega Baja,Alacant/Alicante,03,7192.6
+03134,la Vall d'Alcalà,la Marina Alta,Alacant/Alicante,03,2286.41
+03135,la Vall d'Ebo,la Marina Alta,Alacant/Alicante,03,3244.81
+03136,la Vall de Gallinera,la Marina Alta,Alacant/Alicante,03,5366.74
+03137,la Vall de Laguar,la Marina Alta,Alacant/Alicante,03,2307.15
+03138,el Verger,la Marina Alta,Alacant/Alicante,03,810.48
+03139,la Vila Joiosa,la Marina Baixa,Alacant/Alicante,03,5890.46
+03140,Villena,l'Alt Vinalopó/El Alto Vinalopó,Alacant/Alicante,03,34505.82
+03901,els Poblets,la Marina Alta,Alacant/Alicante,03,368.33
+03902,Pilar de la Horadada,el Baix Segura/La Vega Baja,Alacant/Alicante,03,7782.71
+03903,Los Montesinos,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1499.26
+03904,San Isidro,el Baix Segura/La Vega Baja,Alacant/Alicante,03,1141.76
+12001,Atzeneta del Maestrat,l'Alt Maestrat,Castelló/Castellón,12,7119.99
+12002,Aín,la Plana Baixa,Castelló/Castellón,12,1229.52
+12003,Albocàsser,l'Alt Maestrat,Castelló/Castellón,12,8236.17
+12004,Alcalà de Xivert,el Baix Maestrat,Castelló/Castellón,12,16765.04
+12005,l'Alcora,l'Alcalatén,Castelló/Castellón,12,9523.18
+12006,Alcudia de Veo,la Plana Baixa,Castelló/Castellón,12,3067.14
+12007,Alfondeguilla,la Plana Baixa,Castelló/Castellón,12,2834.27
+12008,Algimia de Almonacid,El Alto Palancia,Castelló/Castellón,12,2034.09
+12009,Almassora,la Plana Alta,Castelló/Castellón,12,3318.21
+12010,Almedíjar,El Alto Palancia,Castelló/Castellón,12,2090.66
+12011,Almenara,la Plana Baixa,Castelló/Castellón,12,2760.08
+12012,Altura,El Alto Palancia,Castelló/Castellón,12,12943.76
+12013,Arañuel,El Alto Mijares,Castelló/Castellón,12,1916.73
+12014,Ares del Maestrat,l'Alt Maestrat,Castelló/Castellón,12,11874.91
+12015,Argelita,El Alto Mijares,Castelló/Castellón,12,1547.7
+12016,Artana,la Plana Baixa,Castelló/Castellón,12,3634.87
+12017,Ayódar,El Alto Mijares,Castelló/Castellón,12,2437.46
+12018,Azuébar,El Alto Palancia,Castelló/Castellón,12,2341.13
+12020,Barracas,El Alto Palancia,Castelló/Castellón,12,4215.67
+12021,Betxí,la Plana Baixa,Castelló/Castellón,12,2140.24
+12022,Bejís,El Alto Palancia,Castelló/Castellón,12,4235.76
+12024,Benafer,El Alto Palancia,Castelló/Castellón,12,1703.68
+12025,Benafigos,l'Alt Maestrat,Castelló/Castellón,12,3562.14
+12026,Benassal,l'Alt Maestrat,Castelló/Castellón,12,7962.65
+12027,Benicarló,el Baix Maestrat,Castelló/Castellón,12,4792.39
+12028,Benicàssim,la Plana Alta,Castelló/Castellón,12,3627.6
+12029,Benlloc,la Plana Alta,Castelló/Castellón,12,4356.11
+12031,Borriol,la Plana Alta,Castelló/Castellón,12,6160.17
+12032,Borriana,la Plana Baixa,Castelló/Castellón,12,4689.83
+12033,Cabanes,la Plana Alta,Castelló/Castellón,12,13159.0
+12034,Càlig,el Baix Maestrat,Castelló/Castellón,12,2749.91
+12036,Canet lo Roig,el Baix Maestrat,Castelló/Castellón,12,6874.23
+12037,Castell de Cabres,el Baix Maestrat,Castelló/Castellón,12,3073.49
+12038,Castellfort,els Ports,Castelló/Castellón,12,6677.42
+12039,Castellnovo,El Alto Palancia,Castelló/Castellón,12,1920.94
+12040,Castelló de la Plana,la Plana Alta,Castelló/Castellón,12,11136.43
+12041,Castillo de Villamalefa,El Alto Mijares,Castelló/Castellón,12,3775.56
+12042,Catí,l'Alt Maestrat,Castelló/Castellón,12,10242.97
+12043,Caudiel,El Alto Palancia,Castelló/Castellón,12,6237.94
+12044,Cervera del Maestre,el Baix Maestrat,Castelló/Castellón,12,9335.23
+12045,Cinctorres,els Ports,Castelló/Castellón,12,3508.36
+12046,Cirat,El Alto Mijares,Castelló/Castellón,12,4111.43
+12048,Cortes de Arenoso,El Alto Mijares,Castelló/Castellón,12,8046.02
+12049,Costur,l'Alcalatén,Castelló/Castellón,12,2194.42
+12050,les Coves de Vinromà,la Plana Alta,Castelló/Castellón,12,13656.34
+12051,Culla,l'Alt Maestrat,Castelló/Castellón,12,11593.68
+12052,Xert,el Baix Maestrat,Castelló/Castellón,12,8259.3
+12053,Xilxes,la Plana Baixa,Castelló/Castellón,12,1350.89
+12055,Xodos,l'Alcalatén,Castelló/Castellón,12,4428.56
+12056,Chóvar,El Alto Palancia,Castelló/Castellón,12,1831.76
+12057,Eslida,la Plana Baixa,Castelló/Castellón,12,1813.41
+12058,Espadilla,El Alto Mijares,Castelló/Castellón,12,1196.86
+12059,Fanzara,El Alto Mijares,Castelló/Castellón,12,3499.19
+12060,Figueroles,l'Alcalatén,Castelló/Castellón,12,1209.51
+12061,Forcall,els Ports,Castelló/Castellón,12,3922.84
+12063,Fuente la Reina,El Alto Mijares,Castelló/Castellón,12,741.94
+12064,Fuentes de Ayódar,El Alto Mijares,Castelló/Castellón,12,1098.77
+12065,Gaibiel,El Alto Palancia,Castelló/Castellón,12,1808.42
+12067,Geldo,El Alto Palancia,Castelló/Castellón,12,56.37
+12068,Herbers,els Ports,Castelló/Castellón,12,2713.6
+12069,Higueras,El Alto Palancia,Castelló/Castellón,12,1184.82
+12070,la Jana,el Baix Maestrat,Castelló/Castellón,12,1952.41
+12071,Jérica,El Alto Palancia,Castelló/Castellón,12,7829.27
+12072,Llucena,l'Alcalatén,Castelló/Castellón,12,13710.41
+12073,Ludiente,El Alto Mijares,Castelló/Castellón,12,3136.43
+12074,la Llosa,la Plana Baixa,Castelló/Castellón,12,997.93
+12075,la Mata de Morella,els Ports,Castelló/Castellón,12,1516.75
+12076,Matet,El Alto Palancia,Castelló/Castellón,12,1489.3
+12077,Moncofa,la Plana Baixa,Castelló/Castellón,12,1434.75
+12078,Montán,El Alto Mijares,Castelló/Castellón,12,3410.75
+12079,Montanejos,El Alto Mijares,Castelló/Castellón,12,3781.0
+12080,Morella,els Ports,Castelló/Castellón,12,41382.6
+12081,Navajas,El Alto Palancia,Castelló/Castellón,12,788.86
+12082,Nules,la Plana Baixa,Castelló/Castellón,12,4988.08
+12083,Olocau del Rey,els Ports,Castelló/Castellón,12,4399.93
+12084,Onda,la Plana Baixa,Castelló/Castellón,12,10829.73
+12085,Orpesa,la Plana Alta,Castelló/Castellón,12,2651.09
+12087,Palanques,els Ports,Castelló/Castellón,12,1432.96
+12088,Pavías,El Alto Palancia,Castelló/Castellón,12,1441.63
+12089,Peníscola,el Baix Maestrat,Castelló/Castellón,12,7910.36
+12090,Pina de Montalgrao,El Alto Palancia,Castelló/Castellón,12,3177.04
+12091,Portell de Morella,els Ports,Castelló/Castellón,12,4970.64
+12092,Puebla de Arenoso,El Alto Mijares,Castelló/Castellón,12,4254.24
+12093,La Pobla de Benifassà,el Baix Maestrat,Castelló/Castellón,12,13614.4
+12094,la Pobla Tornesa,la Plana Alta,Castelló/Castellón,12,2593.27
+12095,Ribesalbes,la Plana Baixa,Castelló/Castellón,12,854.44
+12096,Rossell,el Baix Maestrat,Castelló/Castellón,12,7495.14
+12097,Sacañet,El Alto Palancia,Castelló/Castellón,12,3050.5
+12098,la Salzadella,el Baix Maestrat,Castelló/Castellón,12,4979.96
+12099,Sant Jordi,el Baix Maestrat,Castelló/Castellón,12,3653.78
+12100,Sant Mateu,el Baix Maestrat,Castelló/Castellón,12,6483.44
+12101,San Rafael del Río,el Baix Maestrat,Castelló/Castellón,12,2113.83
+12102,Santa Magdalena de Pulpis,el Baix Maestrat,Castelló/Castellón,12,6656.22
+12103,la Serratella,l'Alt Maestrat,Castelló/Castellón,12,1882.81
+12104,Segorbe,El Alto Palancia,Castelló/Castellón,12,10623.89
+12105,Sierra Engarcerán,la Plana Alta,Castelló/Castellón,12,8204.48
+12106,Soneja,El Alto Palancia,Castelló/Castellón,12,2898.56
+12107,Sot de Ferrer,El Alto Palancia,Castelló/Castellón,12,863.52
+12108,Suera,la Plana Baixa,Castelló/Castellón,12,2222.91
+12109,Tales,la Plana Baixa,Castelló/Castellón,12,1453.26
+12110,Teresa,El Alto Palancia,Castelló/Castellón,12,1988.9
+12111,Tírig,l'Alt Maestrat,Castelló/Castellón,12,4237.39
+12112,Todolella,els Ports,Castelló/Castellón,12,3404.26
+12113,Toga,El Alto Mijares,Castelló/Castellón,12,1353.01
+12114,Torás,El Alto Palancia,Castelló/Castellón,12,1678.5
+12115,El Toro,El Alto Palancia,Castelló/Castellón,12,11004.55
+12116,Torralba del Pinar,El Alto Mijares,Castelló/Castellón,12,2120.06
+12117,Torreblanca,la Plana Alta,Castelló/Castellón,12,2975.14
+12118,Torrechiva,El Alto Mijares,Castelló/Castellón,12,1185.22
+12119,la Torre d'En Besora,l'Alt Maestrat,Castelló/Castellón,12,1231.87
+12120,la Torre d'en Doménec,la Plana Alta,Castelló/Castellón,12,318.85
+12121,Traiguera,el Baix Maestrat,Castelló/Castellón,12,5994.31
+12122,les Useres,l'Alcalatén,Castelló/Castellón,12,8073.87
+12123,Vallat,El Alto Mijares,Castelló/Castellón,12,500.75
+12124,Vall d'Alba,la Plana Alta,Castelló/Castellón,12,5295.6
+12125,Vall de Almonacid,El Alto Palancia,Castelló/Castellón,12,2112.78
+12126,la Vall d'Uixó,la Plana Baixa,Castelló/Castellón,12,6711.77
+12127,Vallibona,els Ports,Castelló/Castellón,12,9145.02
+12128,Vilafamés,la Plana Alta,Castelló/Castellón,12,7059.71
+12129,Vilafranca,els Ports,Castelló/Castellón,12,9361.02
+12130,Villahermosa del Río,El Alto Mijares,Castelló/Castellón,12,10888.84
+12131,Villamalur,El Alto Mijares,Castelló/Castellón,12,1948.27
+12132,Vilanova d'Alcolea,la Plana Alta,Castelló/Castellón,12,6847.16
+12133,Villanueva de Viver,El Alto Mijares,Castelló/Castellón,12,586.87
+12134,Vilar de Canes,l'Alt Maestrat,Castelló/Castellón,12,1592.2
+12135,Vila-real,la Plana Baixa,Castelló/Castellón,12,5518.95
+12136,la Vilavella,la Plana Baixa,Castelló/Castellón,12,614.97
+12137,Villores,els Ports,Castelló/Castellón,12,530.82
+12138,Vinaròs,el Baix Maestrat,Castelló/Castellón,12,9565.98
+12139,Vistabella del Maestrat,l'Alt Maestrat,Castelló/Castellón,12,15068.03
+12140,Viver,El Alto Palancia,Castelló/Castellón,12,4993.62
+12141,Zorita del Maestrazgo,els Ports,Castelló/Castellón,12,6887.43
+12142,Zucaina,El Alto Mijares,Castelló/Castellón,12,5158.81
+12901,les Alqueries,la Plana Baixa,Castelló/Castellón,12,1294.31
+12902,Sant Joan de Moró,la Plana Alta,Castelló/Castellón,12,2868.37
+46001,Ademuz,El Rincón de Ademuz,València/Valencia,46,10029.0
+46002,Ador,la Safor,València/Valencia,46,1383.64
+46003,Atzeneta d'Albaida,la Vall d'Albaida,València/Valencia,46,617.93
+46004,Agullent,la Vall d'Albaida,València/Valencia,46,1624.4
+46005,Alaquàs,l'Horta Sud,València/Valencia,46,386.09
+46006,Albaida,la Vall d'Albaida,València/Valencia,46,3531.36
+46007,Albal,l'Horta Sud,València/Valencia,46,733.43
+46008,Albalat de la Ribera,la Ribera Baixa,València/Valencia,46,1443.99
+46009,Albalat dels Sorells,l'Horta Nord,València/Valencia,46,474.75
+46010,Albalat dels Tarongers,el Camp de Morvedre,València/Valencia,46,2135.53
+46011,Alberic,la Ribera Alta,València/Valencia,46,2682.14
+46012,Alborache,La Hoya de Buñol,València/Valencia,46,2732.46
+46013,Alboraia,l'Horta Nord,València/Valencia,46,832.47
+46014,Albuixech,l'Horta Nord,València/Valencia,46,436.29
+46015,Alcàsser,l'Horta Sud,València/Valencia,46,894.62
+46016,Alcàntera de Xúquer,la Ribera Alta,València/Valencia,46,342.61
+46017,Alzira,la Ribera Alta,València/Valencia,46,11092.9
+46018,Alcublas,La Serranía,València/Valencia,46,4347.08
+46019,l'Alcúdia,la Ribera Alta,València/Valencia,46,2367.55
+46020,l'Alcúdia de Crespins,la Costera,València/Valencia,46,516.93
+46021,Aldaia,l'Horta Sud,València/Valencia,46,1613.6
+46022,Alfafar,l'Horta Sud,València/Valencia,46,992.25
+46023,Alfauir,la Safor,València/Valencia,46,622.43
+46024,Alfara de la Baronia,el Camp de Morvedre,València/Valencia,46,1171.53
+46025,Alfara del Patriarca,l'Horta Nord,València/Valencia,46,197.17
+46026,Alfarb,la Ribera Alta,València/Valencia,46,2058.46
+46027,Alfarrasí,la Vall d'Albaida,València/Valencia,46,639.71
+46028,Algar de Palància,el Camp de Morvedre,València/Valencia,46,1328.97
+46029,Algemesí,la Ribera Alta,València/Valencia,46,4131.21
+46030,Algímia d'Alfara,el Camp de Morvedre,València/Valencia,46,1445.86
+46031,Alginet,la Ribera Alta,València/Valencia,46,2408.31
+46032,Almàssera,l'Horta Nord,València/Valencia,46,268.94
+46033,Almiserà,la Safor,València/Valencia,46,746.95
+46034,Almoines,la Safor,València/Valencia,46,211.94
+46035,Almussafes,la Ribera Baixa,València/Valencia,46,1077.24
+46036,Alpuente,La Serranía,València/Valencia,46,13831.21
+46037,l'Alqueria de la Comtessa,la Safor,València/Valencia,46,215.48
+46038,Andilla,La Serranía,València/Valencia,46,14310.15
+46039,Anna,La Canal de Navarrés,València/Valencia,46,2145.36
+46040,Antella,la Ribera Alta,València/Valencia,46,1758.37
+46041,Aras de los Olmos,La Serranía,València/Valencia,46,7602.16
+46042,Aielo de Malferit,la Vall d'Albaida,València/Valencia,46,2674.63
+46043,Aielo de Rugat,la Vall d'Albaida,València/Valencia,46,778.24
+46044,Ayora,El Valle de Cofrentes-Ayora,València/Valencia,46,44641.57
+46045,Barxeta,la Costera,València/Valencia,46,2852.98
+46046,Barx,la Safor,València/Valencia,46,1611.46
+46047,Bèlgida,la Vall d'Albaida,València/Valencia,46,1726.87
+46048,Bellreguard,la Safor,València/Valencia,46,284.52
+46049,Bellús,la Vall d'Albaida,València/Valencia,46,954.37
+46050,Benagéber,La Serranía,València/Valencia,46,6981.1
+46051,Benaguasil,el Camp de Túria,València/Valencia,46,2521.12
+46052,Benavites,el Camp de Morvedre,València/Valencia,46,427.23
+46053,Beneixida,la Ribera Alta,València/Valencia,46,319.72
+46054,Benetússer,l'Horta Sud,València/Valencia,46,77.34
+46055,Beniarjó,la Safor,València/Valencia,46,276.75
+46056,Beniatjar,la Vall d'Albaida,València/Valencia,46,1137.61
+46057,Benicolet,la Vall d'Albaida,València/Valencia,46,1133.33
+46058,Benifairó de les Valls,el Camp de Morvedre,València/Valencia,46,434.73
+46059,Benifairó de la Valldigna,la Safor,València/Valencia,46,2017.93
+46060,Benifaió,la Ribera Alta,València/Valencia,46,2016.27
+46061,Beniflá,la Safor,València/Valencia,46,62.62
+46062,Benigànim,la Vall d'Albaida,València/Valencia,46,3345.26
+46063,Benimodo,la Ribera Alta,València/Valencia,46,1252.47
+46064,Benimuslem,la Ribera Alta,València/Valencia,46,415.39
+46065,Beniparrell,l'Horta Sud,València/Valencia,46,364.87
+46066,Benirredrà,la Safor,València/Valencia,46,38.9
+46067,Benissanó,el Camp de Túria,València/Valencia,46,225.21
+46068,Benissoda,la Vall d'Albaida,València/Valencia,46,404.15
+46069,Benissuera,la Vall d'Albaida,València/Valencia,46,213.31
+46070,Bétera,el Camp de Túria,València/Valencia,46,7515.79
+46071,Bicorp,La Canal de Navarrés,València/Valencia,46,13662.2
+46072,Bocairent,la Vall d'Albaida,València/Valencia,46,9700.61
+46073,Bolbaite,La Canal de Navarrés,València/Valencia,46,4039.3
+46074,Bonrepòs i Mirambell,l'Horta Nord,València/Valencia,46,105.86
+46075,Bufali,la Vall d'Albaida,València/Valencia,46,319.3
+46076,Bugarra,La Serranía,València/Valencia,46,3993.44
+46077,Buñol,La Hoya de Buñol,València/Valencia,46,11254.79
+46078,Burjassot,l'Horta Nord,València/Valencia,46,348.77
+46079,Calles,La Serranía,València/Valencia,46,6491.97
+46080,Camporrobles,La Plana de Utiel-Requena,València/Valencia,46,8946.83
+46081,Canals,la Costera,València/Valencia,46,2188.71
+46082,Canet d'En Berenguer,el Camp de Morvedre,València/Valencia,46,395.02
+46083,Carcaixent,la Ribera Alta,València/Valencia,46,5895.35
+46084,Càrcer,la Ribera Alta,València/Valencia,46,734.49
+46085,Carlet,la Ribera Alta,València/Valencia,46,4563.54
+46086,Carrícola,la Vall d'Albaida,València/Valencia,46,460.11
+46087,Casas Altas,El Rincón de Ademuz,València/Valencia,46,1594.51
+46088,Casas Bajas,El Rincón de Ademuz,València/Valencia,46,2264.78
+46089,Casinos,el Camp de Túria,València/Valencia,46,4164.46
+46090,Castelló de Rugat,la Vall d'Albaida,València/Valencia,46,1902.48
+46091,Castellonet de la Conquesta,la Safor,València/Valencia,46,544.69
+46092,Castielfabib,El Rincón de Ademuz,València/Valencia,46,10622.54
+46093,Catadau,la Ribera Alta,València/Valencia,46,3546.59
+46094,Catarroja,l'Horta Sud,València/Valencia,46,1306.93
+46095,Caudete de las Fuentes,La Plana de Utiel-Requena,València/Valencia,46,3458.94
+46096,Cerdà,la Costera,València/Valencia,46,148.02
+46097,Cofrentes,El Valle de Cofrentes-Ayora,València/Valencia,46,10317.11
+46098,Corbera,la Ribera Baixa,València/Valencia,46,2034.13
+46099,Cortes de Pallás,El Valle de Cofrentes-Ayora,València/Valencia,46,23301.58
+46100,Cotes,la Ribera Alta,València/Valencia,46,632.73
+46101,Quart de les Valls,el Camp de Morvedre,València/Valencia,46,843.16
+46102,Quart de Poblet,l'Horta Sud,València/Valencia,46,1969.32
+46103,Quartell,el Camp de Morvedre,València/Valencia,46,317.99
+46104,Quatretonda,la Vall d'Albaida,València/Valencia,46,4359.3
+46105,Cullera,la Ribera Baixa,València/Valencia,46,5394.97
+46106,Chelva,La Serranía,València/Valencia,46,19036.53
+46107,Chella,La Canal de Navarrés,València/Valencia,46,4350.03
+46108,Chera,La Plana de Utiel-Requena,València/Valencia,46,4969.67
+46109,Cheste,La Hoya de Buñol,València/Valencia,46,7148.28
+46110,Xirivella,l'Horta Sud,València/Valencia,46,514.23
+46111,Chiva,La Hoya de Buñol,València/Valencia,46,17794.94
+46112,Chulilla,La Serranía,València/Valencia,46,6163.24
+46113,Daimús,la Safor,València/Valencia,46,315.59
+46114,Domeño,La Serranía,València/Valencia,46,6886.61
+46115,Dos Aguas,La Hoya de Buñol,València/Valencia,46,12151.0
+46116,l'Eliana,el Camp de Túria,València/Valencia,46,869.94
+46117,Emperador,l'Horta Nord,València/Valencia,46,2.88
+46118,Enguera,La Canal de Navarrés,València/Valencia,46,24198.69
+46119,l'Énova,la Ribera Alta,València/Valencia,46,767.65
+46120,Estivella,el Camp de Morvedre,València/Valencia,46,2092.72
+46121,Estubeny,la Costera,València/Valencia,46,641.99
+46122,Faura,el Camp de Morvedre,València/Valencia,46,163.74
+46123,Favara,la Ribera Baixa,València/Valencia,46,943.08
+46124,Fontanars dels Alforins,la Vall d'Albaida,València/Valencia,46,7468.72
+46125,Fortaleny,la Ribera Baixa,València/Valencia,46,457.08
+46126,Foios,l'Horta Nord,València/Valencia,46,647.98
+46127,la Font d'en Carròs,la Safor,València/Valencia,46,990.51
+46128,la Font de la Figuera,la Costera,València/Valencia,46,8470.75
+46129,Fuenterrobles,La Plana de Utiel-Requena,València/Valencia,46,4943.68
+46130,Gavarda,la Ribera Alta,València/Valencia,46,798.77
+46131,Gandia,la Safor,València/Valencia,46,6108.71
+46132,el Genovés,la Costera,València/Valencia,46,1516.82
+46133,Gestalgar,La Serranía,València/Valencia,46,7051.52
+46134,Gilet,el Camp de Morvedre,València/Valencia,46,1128.69
+46135,Godella,l'Horta Nord,València/Valencia,46,825.78
+46136,Godelleta,La Hoya de Buñol,València/Valencia,46,3737.82
+46137,la Granja de la Costera,la Costera,València/Valencia,46,83.66
+46138,Guadasséquies,la Vall d'Albaida,València/Valencia,46,326.12
+46139,Guadassuar,la Ribera Alta,València/Valencia,46,3526.22
+46140,Guardamar de la Safor,la Safor,València/Valencia,46,109.1
+46141,Higueruelas,La Serranía,València/Valencia,46,1902.23
+46142,Jalance,El Valle de Cofrentes-Ayora,València/Valencia,46,9476.33
+46143,Xeraco,la Safor,València/Valencia,46,2035.02
+46144,Jarafuel,El Valle de Cofrentes-Ayora,València/Valencia,46,10307.61
+46145,Xàtiva,la Costera,València/Valencia,46,7656.8
+46146,Xeresa,la Safor,València/Valencia,46,1694.14
+46147,Llíria,el Camp de Túria,València/Valencia,46,22788.68
+46148,Loriguilla,el Camp de Túria,València/Valencia,46,7247.22
+46149,Losa del Obispo,La Serranía,València/Valencia,46,1217.45
+46150,Llutxent,la Vall d'Albaida,València/Valencia,46,4012.52
+46151,Llocnou d'En Fenollet,la Costera,València/Valencia,46,153.24
+46152,Llocnou de la Corona,l'Horta Sud,València/Valencia,46,1.26
+46153,Llocnou de Sant Jeroni,la Safor,València/Valencia,46,647.09
+46154,Llanera de Ranes,la Costera,València/Valencia,46,926.35
+46155,Llaurí,la Ribera Baixa,València/Valencia,46,1365.5
+46156,Llombai,la Ribera Alta,València/Valencia,46,5560.19
+46157,la Llosa de Ranes,la Costera,València/Valencia,46,712.8
+46158,Macastre,La Hoya de Buñol,València/Valencia,46,3747.36
+46159,Manises,l'Horta Sud,València/Valencia,46,1938.06
+46160,Manuel,la Ribera Alta,València/Valencia,46,605.06
+46161,Marines,el Camp de Túria,València/Valencia,46,3571.44
+46162,Massalavés,la Ribera Alta,València/Valencia,46,746.35
+46163,Massalfassar,l'Horta Nord,València/Valencia,46,281.29
+46164,Massamagrell,l'Horta Nord,València/Valencia,46,628.52
+46165,Massanassa,l'Horta Sud,València/Valencia,46,565.48
+46166,Meliana,l'Horta Nord,València/Valencia,46,469.97
+46167,Millares,La Canal de Navarrés,València/Valencia,46,10551.72
+46168,Miramar,la Safor,València/Valencia,46,254.37
+46169,Mislata,l'Horta Sud,València/Valencia,46,229.27
+46170,Moixent,la Costera,València/Valencia,46,14961.52
+46171,Montcada,l'Horta Nord,València/Valencia,46,1582.41
+46172,Montserrat,la Ribera Alta,València/Valencia,46,4592.03
+46173,Montaverner,la Vall d'Albaida,València/Valencia,46,738.21
+46174,Montesa,la Costera,València/Valencia,46,4812.42
+46175,Montitxelvo,la Vall d'Albaida,València/Valencia,46,824.65
+46176,Montroi,la Ribera Alta,València/Valencia,46,3133.7
+46177,Museros,l'Horta Nord,València/Valencia,46,1247.44
+46178,Nàquera,el Camp de Túria,València/Valencia,46,3871.52
+46179,Navarrés,La Canal de Navarrés,València/Valencia,46,4704.59
+46180,Novetlè,la Costera,València/Valencia,46,147.21
+46181,Oliva,la Safor,València/Valencia,46,6016.34
+46182,Olocau,el Camp de Túria,València/Valencia,46,3735.01
+46183,l'Olleria,la Vall d'Albaida,València/Valencia,46,3221.95
+46184,Ontinyent,la Vall d'Albaida,València/Valencia,46,12545.81
+46185,Otos,la Vall d'Albaida,València/Valencia,46,1108.04
+46186,Paiporta,l'Horta Sud,València/Valencia,46,401.51
+46187,Palma de Gandía,la Safor,València/Valencia,46,1391.55
+46188,Palmera,la Safor,València/Valencia,46,97.85
+46189,el Palomar,la Vall d'Albaida,València/Valencia,46,776.21
+46190,Paterna,l'Horta Nord,València/Valencia,46,3672.79
+46191,Pedralba,La Serranía,València/Valencia,46,5920.95
+46192,Petrés,el Camp de Morvedre,València/Valencia,46,187.56
+46193,Picanya,l'Horta Sud,València/Valencia,46,722.02
+46194,Picassent,l'Horta Sud,València/Valencia,46,8573.98
+46195,Piles,la Safor,València/Valencia,46,390.94
+46196,Pinet,la Vall d'Albaida,València/Valencia,46,1189.54
+46197,Polinyà de Xúquer,la Ribera Baixa,València/Valencia,46,919.74
+46198,Potries,la Safor,València/Valencia,46,307.49
+46199,la Pobla de Farnals,l'Horta Nord,València/Valencia,46,361.96
+46200,la Pobla del Duc,la Vall d'Albaida,València/Valencia,46,1887.68
+46201,Puebla de San Miguel,El Rincón de Ademuz,València/Valencia,46,6360.02
+46202,la Pobla de Vallbona,el Camp de Túria,València/Valencia,46,3324.47
+46203,la Pobla Llarga,la Ribera Alta,València/Valencia,46,1009.7
+46204,el Puig de Santa Maria,l'Horta Nord,València/Valencia,46,2688.29
+46205,Puçol,l'Horta Nord,València/Valencia,46,1811.5
+46206,Quesa,La Canal de Navarrés,València/Valencia,46,7321.46
+46207,Rafelbunyol,l'Horta Nord,València/Valencia,46,403.24
+46208,Rafelcofer,la Safor,València/Valencia,46,203.48
+46209,Rafelguaraf,la Ribera Alta,València/Valencia,46,1626.85
+46210,Ráfol de Salem,la Vall d'Albaida,València/Valencia,46,432.72
+46211,el Real de Gandia,la Safor,València/Valencia,46,607.54
+46212,Real,la Ribera Alta,València/Valencia,46,1826.66
+46213,Requena,La Plana de Utiel-Requena,València/Valencia,46,81426.9
+46214,Riba-roja de Túria,el Camp de Túria,València/Valencia,46,5768.56
+46215,Riola,la Ribera Baixa,València/Valencia,46,559.21
+46216,Rocafort,l'Horta Nord,València/Valencia,46,245.23
+46217,Rotglà i Corberà,la Costera,València/Valencia,46,627.16
+46218,Ròtova,la Safor,València/Valencia,46,765.89
+46219,Rugat,la Vall d'Albaida,València/Valencia,46,323.84
+46220,Sagunt,el Camp de Morvedre,València/Valencia,46,13405.81
+46221,Salem,la Vall d'Albaida,València/Valencia,46,860.93
+46222,Sant Joanet,la Ribera Alta,València/Valencia,46,185.82
+46223,Sedaví,l'Horta Sud,València/Valencia,46,182.49
+46224,Segart,el Camp de Morvedre,València/Valencia,46,664.69
+46225,Sellent,la Ribera Alta,València/Valencia,46,1400.92
+46226,Sempere,la Vall d'Albaida,València/Valencia,46,380.95
+46227,Senyera,la Ribera Alta,València/Valencia,46,203.15
+46228,Serra,el Camp de Túria,València/Valencia,46,5738.59
+46229,Siete Aguas,La Hoya de Buñol,València/Valencia,46,11044.89
+46230,Silla,l'Horta Sud,València/Valencia,46,2503.27
+46231,Simat de la Valldigna,la Safor,València/Valencia,46,3848.16
+46232,Sinarcas,La Plana de Utiel-Requena,València/Valencia,46,10243.83
+46233,Sollana,la Ribera Baixa,València/Valencia,46,3922.07
+46234,Sot de Chera,La Serranía,València/Valencia,46,3874.88
+46235,Sueca,la Ribera Baixa,València/Valencia,46,9244.35
+46236,Sumacàrcer,la Ribera Alta,València/Valencia,46,2009.44
+46237,Tavernes Blanques,l'Horta Nord,València/Valencia,46,78.3
+46238,Tavernes de la Valldigna,la Safor,València/Valencia,46,4925.56
+46239,Teresa de Cofrentes,El Valle de Cofrentes-Ayora,València/Valencia,46,11079.76
+46240,Terrateig,la Vall d'Albaida,València/Valencia,46,628.11
+46241,Titaguas,La Serranía,València/Valencia,46,6320.34
+46242,Torrebaja,El Rincón de Ademuz,València/Valencia,46,471.48
+46243,Torrella,la Costera,València/Valencia,46,116.19
+46244,Torrent,l'Horta Sud,València/Valencia,46,6948.95
+46245,Torres Torres,el Camp de Morvedre,València/Valencia,46,1177.8
+46246,Tous,la Ribera Alta,València/Valencia,46,12754.86
+46247,Tuéjar,La Serranía,València/Valencia,46,12190.06
+46248,Turís,la Ribera Alta,València/Valencia,46,8041.69
+46249,Utiel,La Plana de Utiel-Requena,València/Valencia,46,23686.3
+46250,València,València,València/Valencia,46,13872.38
+46251,Vallada,la Costera,València/Valencia,46,6150.92
+46252,Vallanca,El Rincón de Ademuz,València/Valencia,46,5659.13
+46253,Vallés,la Costera,València/Valencia,46,123.6
+46254,Venta del Moro,La Plana de Utiel-Requena,València/Valencia,46,27207.42
+46255,Vilallonga,la Safor,València/Valencia,46,4331.56
+46256,Vilamarxant,el Camp de Túria,València/Valencia,46,7148.91
+46257,Castelló,la Ribera Alta,València/Valencia,46,2030.92
+46258,Villar del Arzobispo,La Serranía,València/Valencia,46,3992.34
+46259,Villargordo del Cabriel,La Plana de Utiel-Requena,València/Valencia,46,7165.4
+46260,Vinalesa,l'Horta Nord,València/Valencia,46,150.88
+46261,Yátova,La Hoya de Buñol,València/Valencia,46,12036.17
+46262,La Yesa,La Serranía,València/Valencia,46,8467.22
+46263,Zarra,El Valle de Cofrentes-Ayora,València/Valencia,46,4971.26
+46902,Gátova,el Camp de Túria,València/Valencia,46,3045.88
+46903,San Antonio de Benagéber,el Camp de Túria,València/Valencia,46,796.76
+46904,Benicull de Xúquer,la Ribera Baixa,València/Valencia,46,350.37

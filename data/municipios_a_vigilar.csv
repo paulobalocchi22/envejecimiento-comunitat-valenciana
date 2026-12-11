@@ -1,0 +1,21 @@
+﻿cod_ine,nombre,comarca,provincia,cluster4,prioridad,pob_65_2025,pct_65_mas,pct_65_renta_baja,pct_65_extranjeros,plazas_total_x100
+03113,Rojales,el Baix Segura/La Vega Baja,Alacant/Alicante,2,1,6687,38.1,21.7,83.0,1.7
+03118,San Fulgencio,el Baix Segura/La Vega Baja,Alacant/Alicante,2,1,4244,42.8,26.0,83.0,1.7
+03049,Callosa de Segura,el Baix Segura/La Vega Baja,Alacant/Alicante,3,1,3327,16.4,22.0,4.5,1.7
+03005,Albatera,el Baix Segura/La Vega Baja,Alacant/Alicante,3,1,2152,15.7,20.3,15.6,1.7
+03120,San Miguel de Salinas,el Baix Segura/La Vega Baja,Alacant/Alicante,2,1,2044,28.2,26.5,69.4,1.7
+03064,Dolores,el Baix Segura/La Vega Baja,Alacant/Alicante,3,1,1514,18.2,25.3,20.3,1.7
+03069,Finestrat,la Marina Baixa,Alacant/Alicante,3,1,1476,15.2,25.3,51.1,2.7
+03042,el Poble Nou de Benitatxell,la Marina Alta,Alacant/Alicante,2,1,1444,29.8,18.9,74.8,2.8
+03071,Gata de Gorgos,la Marina Alta,Alacant/Alicante,3,1,1430,20.7,20.2,24.1,2.8
+03903,Los Montesinos,el Baix Segura/La Vega Baja,Alacant/Alicante,3,1,1288,22.3,21.1,59.2,1.7
+03012,Algorfa,el Baix Segura/La Vega Baja,Alacant/Alicante,2,1,1275,33.5,23.8,79.7,1.7
+03034,Benijófar,el Baix Segura/La Vega Baja,Alacant/Alicante,2,1,1182,32.2,19.7,72.8,1.7
+03077,el Fondó de les Neus,el Vinalopó Mitjà/El Vinalopó Medio,Alacant/Alicante,2,1,1006,35.3,19.0,55.3,2.2
+46022,Alfafar,l'Horta Sud,València/Valencia,3,2,4380,19.3,21.0,4.2,4.2
+03053,Castalla,l'Alcoià,Alacant/Alicante,3,2,2360,19.7,23.2,16.6,3.1
+12085,Orpesa,la Plana Alta,Castelló/Castellón,3,2,2328,18.4,24.5,19.8,3.8
+12004,Alcalà de Xivert,el Baix Maestrat,Castelló/Castellón,3,2,1820,24.2,20.0,23.3,3.1
+46248,Turís,la Ribera Alta,València/Valencia,3,2,1520,19.4,19.5,12.0,3.3
+46172,Montserrat,la Ribera Alta,València/Valencia,3,2,1362,13.2,22.3,13.2,3.3
+03002,Agost,l'Alacantí,Alacant/Alicante,3,2,1059,20.3,18.0,5.4,3.3

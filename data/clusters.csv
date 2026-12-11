@@ -1,0 +1,337 @@
+﻿cod_ine,nombre,cluster,cluster4
+03002,Agost,0,3
+03004,Aigües,0,3
+03005,Albatera,0,3
+03006,Alcalalí,2,2
+03009,Alcoi,1,1
+03011,l'Alfàs del Pi,2,3
+03012,Algorfa,2,2
+03013,Algueña,1,1
+03014,Alacant,0,3
+03015,Almoradí,0,3
+03018,Altea,0,3
+03019,Aspe,0,3
+03021,Banyeres de Mariola,0,3
+03023,Beneixama,1,1
+03024,Benejúzar,0,3
+03025,Benferri,0,0
+03026,Beniarbeig,0,3
+03030,Benidoleig,2,2
+03031,Benidorm,0,3
+03034,Benijófar,2,2
+03041,Benissa,2,3
+03042,el Poble Nou de Benitatxell,2,2
+03043,Biar,0,3
+03044,Bigastro,0,0
+03046,Busot,2,3
+03047,Calp,2,3
+03048,Callosa d'en Sarrià,0,3
+03049,Callosa de Segura,0,3
+03050,el Campello,0,3
+03052,Cañada,0,3
+03053,Castalla,0,3
+03055,Catral,0,3
+03056,Cocentaina,0,3
+03058,Cox,0,0
+03059,Crevillent,0,3
+03061,Daya Nueva,2,3
+03063,Dénia,0,3
+03064,Dolores,0,3
+03065,Elx,0,3
+03066,Elda,0,3
+03069,Finestrat,0,3
+03070,Formentera del Segura,0,3
+03071,Gata de Gorgos,0,3
+03072,Gaianes,0,3
+03074,Granja de Rocamora,0,0
+03076,Guardamar del Segura,0,3
+03077,el Fondó de les Neus,2,2
+03078,Hondón de los Frailes,2,2
+03079,Ibi,0,0
+03080,Jacarilla,0,3
+03081,Xaló,2,2
+03082,Xàbia,2,3
+03083,Xixona,1,1
+03085,Llíber,2,2
+03088,Monforte del Cid,0,0
+03089,Monòver,0,3
+03090,Mutxamel,0,0
+03092,Muro de Alcoy,0,3
+03093,Novelda,0,3
+03094,la Nucia,0,3
+03095,Ondara,0,3
+03096,Onil,0,3
+03097,Orba,2,2
+03098,Orxeta,2,3
+03099,Orihuela,0,3
+03101,Pedreguer,0,3
+03102,Pego,0,3
+03104,Petrer,0,3
+03105,el Pinós,0,3
+03107,Polop,0,3
+03109,Rafal,0,0
+03111,Redován,0,0
+03112,Relleu,2,3
+03113,Rojales,2,2
+03114,la Romana,2,2
+03116,Salinas,0,3
+03118,San Fulgencio,2,2
+03119,Sant Joan d'Alacant,0,0
+03120,San Miguel de Salinas,2,2
+03121,Santa Pola,0,3
+03122,Sant Vicent del Raspeig,0,0
+03123,Sax,0,3
+03125,Senija,0,0
+03128,Teulada,2,2
+03129,Tibi,0,3
+03133,Torrevieja,2,3
+03138,el Verger,1,3
+03139,la Vila Joiosa,0,3
+03140,Villena,0,3
+03901,els Poblets,2,2
+03902,Pilar de la Horadada,2,3
+03903,Los Montesinos,2,3
+03904,San Isidro,0,3
+12001,Atzeneta del Maestrat,1,1
+12003,Albocàsser,1,1
+12004,Alcalà de Xivert,0,3
+12005,l'Alcora,0,0
+12007,Alfondeguilla,1,1
+12009,Almassora,0,0
+12011,Almenara,0,0
+12012,Altura,0,3
+12016,Artana,1,1
+12021,Betxí,1,0
+12026,Benassal,1,1
+12027,Benicarló,0,3
+12028,Benicàssim,0,0
+12029,Benlloc,1,1
+12031,Borriol,0,0
+12032,Borriana,0,0
+12033,Cabanes,1,1
+12034,Càlig,0,3
+12040,Castelló de la Plana,0,0
+12050,les Coves de Vinromà,1,1
+12053,Xilxes,0,0
+12057,Eslida,1,1
+12071,Jérica,1,1
+12072,Llucena,1,1
+12074,la Llosa,0,0
+12077,Moncofa,0,0
+12080,Morella,1,1
+12081,Navajas,1,3
+12082,Nules,0,0
+12084,Onda,0,0
+12085,Orpesa,0,3
+12089,Peníscola,0,3
+12094,la Pobla Tornesa,0,0
+12095,Ribesalbes,1,1
+12099,Sant Jordi,2,2
+12100,Sant Mateu,1,1
+12102,Santa Magdalena de Pulpis,1,1
+12104,Segorbe,1,1
+12105,Sierra Engarcerán,1,1
+12106,Soneja,1,1
+12109,Tales,1,1
+12117,Torreblanca,1,1
+12121,Traiguera,1,1
+12122,les Useres,1,1
+12124,Vall d'Alba,0,0
+12126,la Vall d'Uixó,0,0
+12128,Vilafamés,1,1
+12129,Vilafranca,1,1
+12135,Vila-real,0,0
+12136,la Vilavella,1,1
+12138,Vinaròs,0,0
+12140,Viver,1,1
+12901,les Alqueries,0,0
+12902,Sant Joan de Moró,0,0
+46001,Ademuz,1,1
+46002,Ador,0,0
+46003,Atzeneta d'Albaida,1,1
+46004,Agullent,0,0
+46005,Alaquàs,0,3
+46006,Albaida,0,3
+46007,Albal,0,0
+46008,Albalat de la Ribera,0,0
+46009,Albalat dels Sorells,0,0
+46010,Albalat dels Tarongers,0,0
+46011,Alberic,0,0
+46012,Alborache,1,1
+46013,Alboraia,0,0
+46014,Albuixech,1,1
+46015,Alcàsser,0,0
+46016,Alcàntera de Xúquer,1,1
+46017,Alzira,0,0
+46019,l'Alcúdia,0,0
+46020,l'Alcúdia de Crespins,0,0
+46021,Aldaia,0,0
+46022,Alfafar,0,3
+46025,Alfara del Patriarca,0,0
+46026,Alfarb,1,0
+46027,Alfarrasí,0,0
+46029,Algemesí,0,0
+46030,Algímia d'Alfara,1,1
+46031,Alginet,0,0
+46032,Almàssera,0,0
+46034,Almoines,0,0
+46035,Almussafes,0,0
+46037,l'Alqueria de la Comtessa,1,1
+46039,Anna,1,1
+46040,Antella,1,1
+46042,Aielo de Malferit,0,0
+46044,Ayora,1,3
+46045,Barxeta,0,0
+46046,Barx,2,3
+46048,Bellreguard,0,0
+46051,Benaguasil,0,3
+46054,Benetússer,0,3
+46055,Beniarjó,1,0
+46058,Benifairó de les Valls,1,1
+46059,Benifairó de la Valldigna,1,1
+46060,Benifaió,0,0
+46062,Benigànim,0,0
+46063,Benimodo,1,0
+46065,Beniparrell,0,0
+46066,Benirredrà,1,1
+46067,Benissanó,1,1
+46070,Bétera,0,0
+46072,Bocairent,0,3
+46073,Bolbaite,1,1
+46074,Bonrepòs i Mirambell,0,0
+46077,Buñol,1,1
+46078,Burjassot,0,3
+46080,Camporrobles,1,1
+46081,Canals,0,0
+46082,Canet d'En Berenguer,0,0
+46083,Carcaixent,0,0
+46084,Càrcer,1,1
+46085,Carlet,0,0
+46089,Casinos,0,3
+46090,Castelló de Rugat,1,1
+46093,Catadau,0,0
+46094,Catarroja,0,0
+46097,Cofrentes,1,1
+46098,Corbera,1,1
+46101,Quart de les Valls,1,1
+46102,Quart de Poblet,0,3
+46103,Quartell,1,1
+46104,Quatretonda,1,1
+46105,Cullera,0,3
+46106,Chelva,1,1
+46107,Chella,1,3
+46109,Cheste,0,0
+46110,Xirivella,0,0
+46111,Chiva,0,0
+46113,Daimús,1,1
+46116,l'Eliana,0,0
+46118,Enguera,1,1
+46119,l'Énova,1,1
+46120,Estivella,1,1
+46122,Faura,1,1
+46123,Favara,0,0
+46124,Fontanars dels Alforins,1,1
+46125,Fortaleny,0,3
+46126,Foios,0,0
+46127,la Font d'en Carròs,1,1
+46128,la Font de la Figuera,1,1
+46130,Gavarda,1,1
+46131,Gandia,0,3
+46132,el Genovés,0,3
+46134,Gilet,0,0
+46135,Godella,0,0
+46136,Godelleta,0,3
+46139,Guadassuar,1,1
+46140,Guardamar de la Safor,0,0
+46143,Xeraco,0,0
+46145,Xàtiva,0,0
+46146,Xeresa,1,1
+46147,Llíria,0,0
+46148,Loriguilla,0,0
+46150,Llutxent,0,3
+46151,Llocnou d'En Fenollet,0,3
+46154,Llanera de Ranes,0,3
+46155,Llaurí,1,1
+46156,Llombai,1,1
+46157,la Llosa de Ranes,0,3
+46158,Macastre,0,0
+46159,Manises,0,0
+46160,Manuel,1,1
+46161,Marines,0,0
+46162,Massalavés,0,0
+46163,Massalfassar,0,0
+46164,Massamagrell,0,0
+46165,Massanassa,1,1
+46166,Meliana,0,0
+46168,Miramar,1,1
+46169,Mislata,0,0
+46170,Moixent,0,3
+46171,Montcada,0,0
+46172,Montserrat,0,3
+46173,Montaverner,0,0
+46174,Montesa,1,0
+46176,Montroi,0,3
+46177,Museros,0,0
+46178,Nàquera,0,0
+46179,Navarrés,1,1
+46180,Novetlè,1,1
+46181,Oliva,0,0
+46182,Olocau,0,0
+46183,l'Olleria,0,3
+46184,Ontinyent,0,0
+46186,Paiporta,0,0
+46187,Palma de Gandía,0,1
+46188,Palmera,0,0
+46190,Paterna,0,0
+46191,Pedralba,0,3
+46192,Petrés,0,3
+46193,Picanya,0,0
+46194,Picassent,0,0
+46195,Piles,0,0
+46197,Polinyà de Xúquer,0,0
+46199,la Pobla de Farnals,0,0
+46200,la Pobla del Duc,1,1
+46202,la Pobla de Vallbona,0,0
+46203,la Pobla Llarga,1,0
+46204,el Puig de Santa Maria,1,1
+46205,Puçol,0,0
+46207,Rafelbunyol,0,0
+46208,Rafelcofer,1,1
+46209,Rafelguaraf,1,1
+46211,el Real de Gandia,0,0
+46212,Real,0,3
+46213,Requena,0,3
+46214,Riba-roja de Túria,0,0
+46215,Riola,1,1
+46216,Rocafort,0,0
+46217,Rotglà i Corberà,1,1
+46218,Ròtova,1,1
+46220,Sagunt,0,0
+46223,Sedaví,0,3
+46227,Senyera,0,0
+46228,Serra,0,0
+46229,Siete Aguas,0,3
+46230,Silla,0,0
+46231,Simat de la Valldigna,1,1
+46232,Sinarcas,1,3
+46233,Sollana,1,1
+46235,Sueca,0,1
+46237,Tavernes Blanques,0,0
+46238,Tavernes de la Valldigna,1,1
+46244,Torrent,0,0
+46245,Torres Torres,0,3
+46246,Tous,1,1
+46247,Tuéjar,1,1
+46248,Turís,0,3
+46249,Utiel,1,3
+46250,València,1,0
+46251,Vallada,1,1
+46254,Venta del Moro,2,2
+46255,Vilallonga,0,0
+46256,Vilamarxant,0,3
+46257,Castelló,1,1
+46258,Villar del Arzobispo,1,1
+46260,Vinalesa,1,1
+46261,Yátova,1,1
+46903,San Antonio de Benagéber,0,0
+46904,Benicull de Xúquer,0,0

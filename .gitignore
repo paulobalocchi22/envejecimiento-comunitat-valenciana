@@ -1,0 +1,20 @@
+# Datos originales pesados: se descargan de las fuentes (ver README)
+data/Censo_CV_filtrado.csv
+data/Estado_civil_76306_CV.csv
+data/renta_mayores_*.csv
+
+# Archivos de trabajo que no forman parte del proyecto final
+PROYECTO.ipynb
+Proyecto_PauloBalocchi.pptx
+sql/CreacionTablas1.sql
+data/clusters_k3.csv
+
+# Archivos que generan Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+desktop.ini
+Thumbs.db
