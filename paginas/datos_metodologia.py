@@ -19,10 +19,11 @@ cobertura = 100 * plazas / feat["pob_65_2025"].sum()
 # ---------------------------------------------------------------------------
 st.markdown("# Envejecer en la Comunitat Valenciana")
 st.markdown(
-    '<p class="subtitulo-portada">Análisis exploratorio con machine learning</p>'
+    '<p class="subtitulo-portada">Dónde viven los mayores más vulnerables y si las residencias están donde se necesitan. '
+    "Un análisis exploratorio con machine learning.</p>"
     '<p class="entradilla">Uno de cada cinco habitantes tiene 65 años o más. Este proyecto agrupa los municipios '
-    "según cómo envejecen y la vulnerabilidad de sus mayores, y compara esos perfiles con la oferta de residencias "
-    "y centros de día.</p>",
+    "según la vulnerabilidad de sus mayores (edad muy avanzada, ingresos bajos y vivir sin pareja) y compara esos "
+    "perfiles con la oferta de residencias y centros de día.</p>",
     unsafe_allow_html=True,
 )
 
@@ -50,7 +51,7 @@ st.markdown(
     """
 <div class="texto">
 
-1. **¿Qué perfiles territoriales de envejecimiento y vulnerabilidad de las personas mayores hay en la Comunitat Valenciana?**
+1. **¿Dónde se concentran las personas mayores más vulnerables en la Comunitat Valenciana, y qué perfiles de municipio hay?**
 2. **¿Cómo se reparte entre esos perfiles la oferta de residencias y centros de día?**
 </div>
 """,

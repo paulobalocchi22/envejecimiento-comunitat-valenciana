@@ -4,7 +4,9 @@
 
 Proyecto final del bootcamp de Data Analyst de Neoland (diciembre de 2026).
 
-**App interactiva:** _enlace pendiente de publicar en Streamlit Community Cloud_
+**App interactiva:** [envejecimiento-cv.streamlit.app](https://envejecimiento-cv.streamlit.app/)
+
+_Si la app lleva tiempo sin visitas, aparecerá dormida: pulsa el botón para despertarla y espera unos segundos._
 
 ![Portada de la aplicación](docs/img/portada.png)
 
@@ -78,7 +80,9 @@ El análisis de perfiles cubre los **336 municipios con dato de ingresos de los 
 
 ## Cómo ejecutarlo
 
-**Solo la app** (los datos procesados están incluidos):
+**En línea:** [envejecimiento-cv.streamlit.app](https://envejecimiento-cv.streamlit.app/)
+
+**Solo la app, en local** (los datos procesados están incluidos):
 
 ```
 pip install -r requirements.txt
