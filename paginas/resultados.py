@@ -212,13 +212,13 @@ st.markdown(
 universo = feat[feat["en_universo"] == 1]
 VARIABLES = [
     ("pct_65_mas", "Mayores de 65 (% de la población)",
-     "El perfil de jubilados extranjeros se separa de todos: uno de cada tres habitantes tiene 65 años o más."),
+     "El perfil violeta se separa de todos: uno de cada tres habitantes tiene 65 años o más."),
     ("ratio_80_65", "Mayores de 80 por cada 100 de 65",
-     "Los pueblos longevos tienen los mayores de más edad; el de jubilados extranjeros, los más jóvenes."),
+     "El verde tiene los mayores de más edad; el violeta, los más jóvenes."),
     ("pct_65_renta_baja", "Mayores con ingresos bajos (%)",
-     "Divide los perfiles en dos: menos envejecido y pueblos longevos por debajo de la media; jubilados extranjeros e ingresos bajos por encima."),
+     "Divide los perfiles en dos: azul y verde por debajo de la media; violeta y amarillo por encima."),
     ("pct_75_sin_pareja", "Mayores de 75 sin pareja (%)",
-     "El de jubilados extranjeros es el más emparejado; los pueblos longevos, los que más mayores sin pareja tienen, sobre todo por viudedad."),
+     "El violeta es el más emparejado; el verde, el que más mayores sin pareja tiene, sobre todo por viudedad."),
 ]
 
 
@@ -300,12 +300,12 @@ c_graf.plotly_chart(fig, config=config_grafico(), width="stretch")
 c_texto.markdown(
     '<div class="lectura-grande"><p><b>Cómo leerlo.</b> Hacia la derecha, más municipios con residencia o centro de día '
     "de los que corresponden a su tamaño; hacia arriba, más plazas por cada mayor en su comarca.</p>"
-    "<p><b>Jubilados extranjeros:</b> abajo a la izquierda. Solo 1 de sus 18 municipios tiene centro, cuando se esperarían "
+    "<p><b>Violeta:</b> abajo a la izquierda. Solo 1 de sus 18 municipios tiene centro, cuando se esperarían "
     "unos 8, y pocas plazas por mayor.</p>"
-    "<p><b>Ingresos bajos:</b> tiene los centros que le tocan por tamaño, pero pocas plazas para tanta población.</p>"
-    "<p><b>Pueblos longevos:</b> arriba a la derecha, con más centros de los esperables y más plazas (en parte porque "
+    "<p><b>Amarillo:</b> tiene los centros que le tocan por tamaño, pero pocas plazas para tanta población.</p>"
+    "<p><b>Verde:</b> arriba a la derecha, con más centros de los esperables y más plazas (en parte porque "
     "algunas de sus comarcas tienen muy pocos mayores).</p>"
-    "<p><b>Menos envejecido:</b> en la media; sin València capital, que tiene muy pocas plazas por mayor (1,86), estaría por encima.</p></div>",
+    "<p><b>Azul:</b> en la media; sin València capital, que tiene muy pocas plazas por mayor (1,86), estaría por encima.</p></div>",
     unsafe_allow_html=True,
 )
 
@@ -323,7 +323,7 @@ st.markdown(
 st.markdown("## Municipios a vigilar")
 st.markdown(
     '<div class="texto">Municipios que cumplen cuatro condiciones a la vez: <b>muchos mayores con ingresos bajos</b> '
-    "(perfiles de jubilados extranjeros e ingresos bajos), <b>1.000 o más mayores</b>, <b>ninguna residencia ni centro de día</b> y una <b>comarca con al menos "
+    "(perfiles violeta y amarillo), <b>1.000 o más mayores</b>, <b>ninguna residencia ni centro de día</b> y una <b>comarca con al menos "
     "un 10% menos plazas por mayor</b> que la media. Se exigen 1.000 mayores porque, a partir de ese tamaño, casi 8 de "
     "cada 10 municipios tienen alguna residencia o centro de día: que estos no tengan ninguno es una excepción.</div>",
     unsafe_allow_html=True,
@@ -365,15 +365,19 @@ conclusiones = [
     ("Los ingresos bajos de los mayores tienen geografía.",
      "Abundan en la provincia de Alicante y son menos frecuentes en las de València y Castelló."),
     ("Intensidad y volumen no coinciden.",
-     f"El perfil de jubilados extranjeros tiene el mayor porcentaje de mayores con ingresos bajos, pero el perfil de ingresos bajos reúne "
+     f"El perfil violeta tiene el mayor porcentaje de mayores con ingresos bajos, pero el amarillo reúne "
      f"al {num(pct_renta_baja_c3, 0)}% de todos ellos."),
     ("Los municipios más envejecidos son destinos de jubilados extranjeros.",
-     "Ese dato no entró en el modelo, pero explica el perfil de jubilados extranjeros."),
-    ("El tamaño explica casi toda la presencia de centros.",
-     "Descontado el tamaño, solo el perfil de jubilados extranjeros tiene claramente menos de lo esperable (1 de 18 municipios)."),
+     "Ese dato no entró en el modelo, pero explica el perfil violeta."),
+    ("Los centros llegan a casi todos los municipios grandes; los huecos están concentrados.",
+     "Casi todos los municipios con más de 3.000 mayores tienen al menos una residencia o centro de día. Descontado el tamaño, "
+     "solo el perfil violeta tiene claramente menos de lo esperable (1 de 18 municipios), y son mayores "
+     "relativamente jóvenes que en unos años necesitarán más estos servicios."),
     ("Hay menos plazas por mayor en la provincia de Alicante.",
      "Entre comarcas, tener más mayores con ingresos bajos va unido a menos plazas por mayor (correlación de Spearman de −0,40): una asociación "
-     "moderada y territorial, no una relación de causa."),
+     "moderada y territorial, no una relación de causa. Además, que haya centros no quiere decir que haya plazas suficientes: "
+     "los informes del sector (Asociación Estatal de Directoras y Gerentes en Servicios Sociales) sitúan a la Comunitat entre "
+     "las comunidades con menos plazas residenciales por mayor de España."),
     ("Uno de cada ocho mayores vive en un municipio sin residencia ni centro de día.",
      f"Son el {num(sin_recurso, 0)}% de los mayores del universo. Trece municipios de la provincia de Alicante, "
      "con muchos mayores con ingresos bajos, sin ningún centro y en comarcas con pocas plazas, quedan señalados para revisión."),

@@ -18,3 +18,6 @@ venv/
 # Sistema
 desktop.ini
 Thumbs.db
+
+# PDFs de trabajo (discurso, entregable): no van al repositorio
+*.pdf

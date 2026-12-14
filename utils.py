@@ -20,12 +20,12 @@ NEUTRO = "#6b7785"       # una sola serie sin relación con los perfiles
 
 COLORES = {0: "#1757ac", 1: "#008a17", 2: "#9887ef", 3: "#f2a600"}
 NOMBRES = {
-    0: "Menos envejecido, con menos mayores con ingresos bajos",
-    1: "Pueblos pequeños con los mayores de más edad",
-    2: "Muy envejecido, con muchos jubilados extranjeros",
-    3: "Más mayores con ingresos bajos, envejecimiento medio",
+    0: "Poco envejecido · Poca pobreza",
+    1: "Envejecido · Poca pobreza · Más soledad",
+    2: "Muy envejecido · Más pobreza · Poca soledad · Extranjeros",
+    3: "Envejecimiento medio · Más pobreza",
 }
-NOMBRES_CORTOS = {0: "Menos envejecido", 1: "Pueblos longevos", 2: "Jubilados extranjeros", 3: "Ingresos bajos"}
+NOMBRES_CORTOS = {0: "Azul", 1: "Verde", 2: "Violeta", 3: "Amarillo"}   # etiquetas de gráficos
 NOMBRE_SIN_DATO = "Sin dato de renta (fuera del modelo)"
 
 # Escala de un solo tono (claro → oscuro) para variables continuas

@@ -115,7 +115,7 @@ with st.expander("Las cuatro variables del modelo"):
         [
             ["Envejecimiento", "% de la población con 65 años o más", "Peso de los mayores en el municipio"],
             ["Longevidad", "Mayores de 80 por cada 100 mayores de 65", "Edades con más necesidad de apoyo y dependencia"],
-            ["Ingresos bajos", "% de mayores de 65 con ingresos por debajo del 60% de la mediana", "Vulnerabilidad económica (ingresos relativos, no pobreza oficial)"],
+            ["Ingresos bajos", "% de mayores de 65 con ingresos por debajo del 60% de la mediana", "Pobreza: es el umbral habitual del riesgo de pobreza (60% de la mediana)"],
             ["Sin pareja", "% de mayores de 75 viudos, solteros, divorciados o separados", "Riesgo de vivir solo (no mide convivencia real)"],
         ],
         columns=["Dimensión", "Cómo se mide", "Qué aporta"],
@@ -195,7 +195,7 @@ st.markdown(
     """
 <div class="texto">
 
-- **Datos agregados por municipio.** Sabemos qué porcentaje de los mayores de cada municipio tiene ingresos bajos, pero no quiénes son. Por eso no se pueden cruzar rasgos de personas: por ejemplo, no sabemos si en los pueblos de jubilados extranjeros los mayores con ingresos bajos son los extranjeros o los españoles.
+- **Datos agregados por municipio.** Sabemos qué porcentaje de los mayores de cada municipio tiene ingresos bajos, pero no quiénes son. Por eso no se pueden cruzar rasgos de personas: por ejemplo, no sabemos si en los pueblos del perfil violeta los mayores con ingresos bajos son los extranjeros o los españoles.
 - **Ingresos relativos y de origen fiscal.** Mide ingresos, no patrimonio, y no es la tasa oficial de pobreza. No se sabe si recoge bien los ingresos de los residentes extranjeros.
 - **Estado civil no es convivencia.** Una viuda puede vivir con su familia; una pareja de hecho figura como soltera.
 - **Solo residencias y centros de día.** La oferta no incluye la atención a domicilio (ayuda a domicilio, teleasistencia), y las plazas son las autorizadas, no las libres ni las públicas.
