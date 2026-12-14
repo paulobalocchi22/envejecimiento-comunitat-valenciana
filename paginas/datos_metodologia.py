@@ -122,8 +122,8 @@ with st.expander("Las cuatro variables del modelo"):
     )
     tabla_html(variables)
     st.markdown(
-        '<p class="nota">Quedan fuera del modelo, y se usan solo para describir los perfiles, el % de mayores extranjeros, '
-        "el sexo y el tamaño del municipio. La oferta de recursos tampoco entra: si entrara, después no se podría comparar "
+        '<p class="nota">Quedan fuera del modelo, y se usan solo para describir los perfiles, el % de mayores extranjeros '
+        "y el tamaño del municipio. La oferta de recursos tampoco entra: si entrara, después no se podría comparar "
         "la oferta con los perfiles sin caer en un razonamiento circular.</p>",
         unsafe_allow_html=True,
     )
