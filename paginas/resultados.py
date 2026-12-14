@@ -166,7 +166,7 @@ with col_leyenda:
     filas = []
     if clases is None:
         filas.append('<div class="titulo">Perfil</div>')
-        for k in range(4):
+        for k in (0, 1, 3, 2):
             filas.append(f'<div class="fila"><span class="muestra" style="background:{COLORES[k]}"></span>'
                          f"<span>{NOMBRES[k]} ({int(perfiles.loc[k, 'municipios'])})</span></div>")
     else:
@@ -191,11 +191,11 @@ with col_leyenda:
 # ---------------------------------------------------------------------------
 st.markdown("## Los cuatro perfiles")
 columnas = st.columns(2, gap="large")
-for k in range(4):
+for i, k in enumerate((0, 1, 3, 2)):
     p = perfiles.loc[k]
     datos = (f"{int(p['municipios'])} municipios, con el {num(p['pct_mayores'], 1)}% de los mayores "
              f"y el {num(p['pct_renta_baja_total'], 1)}% de los mayores con ingresos bajos")
-    columnas[k % 2].markdown(
+    columnas[i % 2].markdown(
         f'<div class="perfil" style="--c:{COLORES[k]}"><h3>{NOMBRES[k]}</h3>'
         f'<div class="datos">{datos}</div><p>{DESCRIPCIONES[k]}</p></div>',
         unsafe_allow_html=True,
@@ -224,7 +224,7 @@ VARIABLES = [
 
 def grafico_variable(col, titulo):
     fig = go.Figure()
-    orden = [3, 2, 1, 0]            # el perfil 0 arriba
+    orden = [2, 3, 1, 0]            # de arriba abajo: azul, verde, amarillo, violeta
     for k in orden:
         y = NOMBRES_CORTOS[k]
         fig.add_trace(go.Scatter(

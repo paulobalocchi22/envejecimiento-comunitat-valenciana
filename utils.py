@@ -22,7 +22,7 @@ COLORES = {0: "#1757ac", 1: "#008a17", 2: "#9887ef", 3: "#f2a600"}
 NOMBRES = {
     0: "Poco envejecido · Poca pobreza",
     1: "Envejecido · Poca pobreza · Más soledad",
-    2: "Muy envejecido · Más pobreza · Poca soledad · Extranjeros",
+    2: "Muy envejecido · Poca soledad · Extranjeros",
     3: "Envejecimiento medio · Más pobreza",
 }
 NOMBRES_CORTOS = {0: "Azul", 1: "Verde", 2: "Violeta", 3: "Amarillo"}   # etiquetas de gráficos
