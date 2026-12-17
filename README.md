@@ -4,6 +4,8 @@
 
 Proyecto final del bootcamp de Data Analyst de Neoland (diciembre de 2026).
 
+🏆 **Proyecto seleccionado para presentarse en el Showtime de Neoland (18 de diciembre de 2026).**
+
 **App interactiva:** [envejecimiento-cv.streamlit.app](https://envejecimiento-cv.streamlit.app/)
 
 _Si la app lleva tiempo sin visitas, aparecerá dormida: pulsa el botón para despertarla y espera unos segundos._
@@ -27,13 +29,13 @@ Los municipios se agrupan en **cuatro perfiles**:
 
 | Perfil | Municipios | % de los mayores | Rasgos |
 |---|---|---|---|
-| Menos envejecido | 123 | 50% | València, Castelló y su entorno; el grupo menos envejecido y con menos mayores con ingresos bajos |
-| Pueblos longevos | 91 | 7% | Pueblos pequeños con los mayores de más edad y más viudedad |
-| Jubilados extranjeros | 18 | 3% | Uno de cada tres habitantes tiene 65 años o más; en 14 de ellos, la mayoría de los mayores son extranjeros |
-| Ingresos bajos | 104 | 40% | Alacant, Elx, Torrevieja, Orihuela, Gandia; reúne a la mitad de los mayores con ingresos bajos de la Comunitat |
+| 🔵 Azul: poco envejecido · poca pobreza | 123 | 50% | València, Castelló y su entorno; el grupo menos envejecido y con menos mayores con ingresos bajos |
+| 🟢 Verde: envejecido · poca pobreza · más soledad | 91 | 7% | Pueblos pequeños con los mayores de más edad y más viudedad |
+| 🟡 Amarillo: envejecimiento medio · más pobreza | 104 | 40% | Alacant, Elx, Torrevieja, Orihuela, Gandia; reúne a la mitad de los mayores con ingresos bajos de la Comunitat |
+| 🟣 Violeta: muy envejecido · poca soledad · extranjeros | 18 | 3% | Uno de cada tres habitantes tiene 65 años o más; en 14 de ellos, la mayoría de los mayores son extranjeros |
 
 - **Los mayores con ingresos bajos se concentran en la provincia de Alicante**, que es también la que tiene menos plazas por cada 100 mayores (2,55, frente a 3,57 en Castelló y 3,73 en València).
-- **El tamaño del municipio explica casi toda la presencia de centros.** Descontado el tamaño, solo el perfil de jubilados extranjeros tiene claramente menos: 1 de 18 municipios con residencia o centro de día, cuando se esperarían unos 8.
+- **El tamaño del municipio explica casi toda la presencia de centros.** Descontado el tamaño, solo el perfil violeta tiene claramente menos: 1 de 18 municipios con residencia o centro de día, cuando se esperarían unos 8.
 - **13 municipios quedan señalados para revisión**: muchos mayores con ingresos bajos, 1.000 o más mayores, ningún centro y una comarca con pocas plazas por mayor.
 
 ## Datos
